@@ -14,7 +14,7 @@ tailwindcss
 
 Getting started:
 
-1. Clone the project from github: git clone
+1. Clone the project from github: git clone https://github.com/oliver-strandvall/starter-template
 2. Run npm install in the root folder
 3. Create a .env file (see .env.example)
 4. Run: npx auth@latest generate
